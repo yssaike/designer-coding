@@ -5477,3 +5477,4 @@
 - `2026-11-17 10:11` — clean up token naming inconsistencies
 - `2026-11-17 10:11` — rename semantic tokens for consistency
 - `2026-11-17 10:11` — update dialog transition timing
+- `2026-11-22 01:20` — tweak select spacing on mobile

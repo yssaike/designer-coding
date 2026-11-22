@@ -203,5 +203,9 @@
   "body text improvement": "2026-11-16",
   "tweak search bar elevation in compact density": "2026-11-16",
   "style: tune snackbar active state on wide screens": "2026-11-16",
-  "normalize the z-index scale": "2026-11-16"
+  "normalize the z-index scale": "2026-11-16",
+  "soften stepper entrance animation": "2026-11-17",
+  "clean up token naming inconsistencies": "2026-11-17",
+  "rename semantic tokens for consistency": "2026-11-17",
+  "update dialog transition timing": "2026-11-17"
 }
