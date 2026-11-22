@@ -5489,3 +5489,4 @@
 - `2026-11-22 01:20` — polish list item transition timing
 - `2026-11-22 01:20` — fix form field selected state
 - `2026-11-22 01:20` — style: tune snackbar shadow at tablet widths
+- `2026-11-22 01:20` — update display heading tokens
