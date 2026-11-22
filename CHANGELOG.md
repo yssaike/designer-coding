@@ -5479,3 +5479,4 @@
 - `2026-11-17 10:11` — update dialog transition timing
 - `2026-11-22 01:20` — tweak select spacing on mobile
 - `2026-11-22 01:20` — correct empty state letter spacing
+- `2026-11-22 01:20` — rename shadow tokens for consistency
