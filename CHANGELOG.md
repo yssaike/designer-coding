@@ -5494,3 +5494,4 @@
 - `2026-11-22 01:20` — normalize page header border radius in high-contrast mode
 - `2026-11-22 01:20` — tweak icon button divider color
 - `2026-11-22 01:20` — style: tweak select spacing
+- `2026-11-22 01:20` — remove unused elevation tokens
