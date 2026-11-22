@@ -48,7 +48,7 @@
     "borderRadius": "12px",
     "borderWidth": "8px",
     "shadow": "2px 7px 22px rgba(0,0,0,0.19)",
-    "size": "2px"
+    "size": "8px"
   },
   "dropdown": {
     "borderRadius": "9999px",

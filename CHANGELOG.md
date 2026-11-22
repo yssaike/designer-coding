@@ -5491,3 +5491,4 @@
 - `2026-11-22 01:20` — style: tune snackbar shadow at tablet widths
 - `2026-11-22 01:20` — update display heading tokens
 - `2026-11-22 01:20` — update card elevation in compact density
+- `2026-11-22 01:20` — normalize page header border radius in high-contrast mode
