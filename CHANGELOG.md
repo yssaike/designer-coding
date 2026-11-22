@@ -5481,3 +5481,4 @@
 - `2026-11-22 01:20` — correct empty state letter spacing
 - `2026-11-22 01:20` — rename shadow tokens for consistency
 - `2026-11-22 01:20` — tweak tooltip max-height
+- `2026-11-22 01:20` — add aria label to button
