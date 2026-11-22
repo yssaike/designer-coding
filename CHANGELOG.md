@@ -5486,3 +5486,4 @@
 - `2026-11-22 01:20` — remove jarring jump in accordion open
 - `2026-11-22 01:20` — respect reduced motion in sidebar
 - `2026-11-22 01:20` — update token output format to CSS variables
+- `2026-11-22 01:20` — polish list item transition timing

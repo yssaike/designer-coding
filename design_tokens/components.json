@@ -14,7 +14,7 @@
     "paddingY": "4px",
     "borderWidth": "12px",
     "fontSize": "12px",
-    "shadow": "4px 6px 15px rgba(0,0,0,0.13)"
+    "shadow": "3px 6px 8px rgba(0,0,0,0.06)"
   },
   "card": {
     "borderRadius": "12px",
