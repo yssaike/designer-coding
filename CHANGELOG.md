@@ -5507,3 +5507,4 @@
 - `2026-11-24 21:13` — fix breadcrumb separator sizing
 - `2026-11-24 21:13` — remove unused primitive tokens
 - `2026-11-24 21:13` — meet WCAG AA contrast on file upload
+- `2026-11-24 21:13` — document token alias conventions
