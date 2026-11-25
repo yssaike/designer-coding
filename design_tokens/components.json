@@ -21,7 +21,7 @@
     "padding": "16px",
     "shadow": "3px 6px 9px rgba(0,0,0,0.06)",
     "borderWidth": "8px",
-    "gap": "4px"
+    "gap": "16px"
   },
   "modal": {
     "borderRadius": "24px",

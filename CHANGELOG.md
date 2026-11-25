@@ -5508,3 +5508,4 @@
 - `2026-11-24 21:13` — remove unused primitive tokens
 - `2026-11-24 21:13` — meet WCAG AA contrast on file upload
 - `2026-11-24 21:13` — document token alias conventions
+- `2026-11-24 21:13` — style: polish toast min-width in form layouts
