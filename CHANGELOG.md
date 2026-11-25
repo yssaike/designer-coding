@@ -5496,3 +5496,4 @@
 - `2026-11-22 01:20` — style: tweak select spacing
 - `2026-11-22 01:20` — remove unused elevation tokens
 - `2026-11-24 21:13` — tweak date picker active state in nested layouts
+- `2026-11-24 21:13` — grid gap adjustment
