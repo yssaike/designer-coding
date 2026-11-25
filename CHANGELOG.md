@@ -5503,3 +5503,4 @@
 - `2026-11-24 21:13` — update neutral palette to reflect new brand direction
 - `2026-11-24 21:13` — flatten nested token structure for clarity
 - `2026-11-24 21:13` — align brand palette with updated guidelines
+- `2026-11-24 21:13` — update form field min-width

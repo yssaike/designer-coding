@@ -5,7 +5,7 @@
     "paddingY": "4px",
     "shadow": "3px 4px 24px rgba(0,0,0,0.07)",
     "fontSize": "1px",
-    "fontWeight": "16px",
+    "fontWeight": "12px",
     "gap": "12px"
   },
   "input": {
