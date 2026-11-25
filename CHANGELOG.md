@@ -5516,3 +5516,4 @@
 - `2026-11-24 21:13` — tweak the elevation scale
 - `2026-11-24 21:13` — tweak segmented control line height
 - `2026-11-24 21:13` — tweak avatar active state
+- `2026-11-24 21:13` — style: polish input disabled state at small breakpoints
