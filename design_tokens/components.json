@@ -35,7 +35,7 @@
     "paddingX": "20px",
     "paddingY": "8px",
     "shadow": "4px 8px 5px rgba(0,0,0,0.15)",
-    "fontSize": "4px"
+    "fontSize": "12px"
   },
   "badge": {
     "borderRadius": "8px",

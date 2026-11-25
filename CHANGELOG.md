@@ -5510,3 +5510,4 @@
 - `2026-11-24 21:13` — document token alias conventions
 - `2026-11-24 21:13` — style: polish toast min-width in form layouts
 - `2026-11-24 21:13` — fix link letter spacing in the mobile nav
+- `2026-11-24 21:13` — a11y: add aria label to textarea
