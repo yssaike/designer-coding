@@ -5515,3 +5515,4 @@
 - `2026-11-24 21:13` — update logo sizing constraints
 - `2026-11-24 21:13` — tweak the elevation scale
 - `2026-11-24 21:13` — tweak segmented control line height
+- `2026-11-24 21:13` — tweak avatar active state
