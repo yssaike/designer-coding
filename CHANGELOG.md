@@ -5513,3 +5513,4 @@
 - `2026-11-24 21:13` — a11y: add aria label to textarea
 - `2026-11-24 21:13` — fix output path in token build config
 - `2026-11-24 21:13` — update logo sizing constraints
+- `2026-11-24 21:13` — tweak the elevation scale
