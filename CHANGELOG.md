@@ -5499,3 +5499,4 @@
 - `2026-11-24 21:13` — grid gap adjustment
 - `2026-11-24 21:13` — clean up generated output artifacts
 - `2026-11-24 21:13` — consolidate duplicate radius tokens
+- `2026-11-24 21:13` — normalize the type scale
