@@ -5512,3 +5512,4 @@
 - `2026-11-24 21:13` — fix link letter spacing in the mobile nav
 - `2026-11-24 21:13` — a11y: add aria label to textarea
 - `2026-11-24 21:13` — fix output path in token build config
+- `2026-11-24 21:13` — update logo sizing constraints
