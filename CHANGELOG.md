@@ -5505,3 +5505,4 @@
 - `2026-11-24 21:13` — align brand palette with updated guidelines
 - `2026-11-24 21:13` — update form field min-width
 - `2026-11-24 21:13` — fix breadcrumb separator sizing
+- `2026-11-24 21:13` — remove unused primitive tokens
