@@ -5521,3 +5521,4 @@
 - `2026-11-24 21:13` — fix missing italic weight token
 - `2026-11-24 21:13` — style: adjust the density scale
 - `2026-11-24 21:13` — move hardcoded values to tokens
+- `2026-11-24 21:13` — consolidate duplicate component tokens
