@@ -5532,3 +5532,4 @@
 - `2026-11-25 17:21` — resolve banner placeholder color on wide screens
 - `2026-11-25 17:21` — feat: tweak the color scale
 - `2026-11-25 17:21` — normalize empty state active state
+- `2026-11-25 17:21` — resolve table row color token
