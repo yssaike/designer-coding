@@ -38,7 +38,7 @@
     "fontSize": "12px"
   },
   "badge": {
-    "borderRadius": "8px",
+    "borderRadius": "9999px",
     "paddingX": "24px",
     "paddingY": "20px",
     "fontSize": "8px",
