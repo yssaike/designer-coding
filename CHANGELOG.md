@@ -5533,3 +5533,4 @@
 - `2026-11-25 17:21` — feat: tweak the color scale
 - `2026-11-25 17:21` — normalize empty state active state
 - `2026-11-25 17:21` — resolve table row color token
+- `2026-11-25 17:21` — respect reduced motion in button
