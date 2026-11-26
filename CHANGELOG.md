@@ -5537,3 +5537,4 @@
 - `2026-11-25 17:21` — resolve spinner elevation for RTL layouts
 - `2026-11-25 17:21` — tweak page header transition timing
 - `2026-11-25 17:21` — tighten compact density spacing
+- `2026-11-25 17:21` — consolidate duplicate motion tokens
