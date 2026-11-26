@@ -13,7 +13,7 @@
   "6xl": "2px",
   "7xl": "2px",
   "sectionGap": "20px",
-  "containerPadding": "12px",
+  "containerPadding": "64px",
   "cardPadding": "4px",
   "inputPadding": "40px",
   "buttonPaddingX": "32px",
