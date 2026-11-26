@@ -5526,3 +5526,4 @@
 - `2026-11-25 17:21` — refine card selected state
 - `2026-11-25 17:21` — improve contrast on pagination
 - `2026-11-25 17:21` — respect reduced motion in tree view
+- `2026-11-25 17:21` — remove unused typography tokens
