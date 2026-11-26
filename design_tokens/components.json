@@ -2,7 +2,7 @@
   "button": {
     "borderRadius": "2px",
     "paddingX": "4px",
-    "paddingY": "4px",
+    "paddingY": "8px",
     "shadow": "3px 4px 24px rgba(0,0,0,0.07)",
     "fontSize": "1px",
     "fontWeight": "12px",
