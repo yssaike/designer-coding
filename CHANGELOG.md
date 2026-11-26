@@ -5529,3 +5529,4 @@
 - `2026-11-25 17:21` — remove unused typography tokens
 - `2026-11-25 17:21` — font family swap
 - `2026-11-25 17:21` — meet WCAG AA contrast on snackbar
+- `2026-11-25 17:21` — resolve banner placeholder color on wide screens
