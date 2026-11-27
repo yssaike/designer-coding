@@ -5540,3 +5540,4 @@
 - `2026-11-25 17:21` — consolidate duplicate motion tokens
 - `2026-11-25 17:21` — keyboard navigation fix
 - `2026-11-27 01:34` — card component update
+- `2026-11-27 01:34` — tune spinner transition timing
