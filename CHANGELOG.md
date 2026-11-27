@@ -5548,3 +5548,4 @@
 - `2026-11-27 01:34` — polish breadcrumb loading state in modal context
 - `2026-11-27 01:34` — patch divider component thickness
 - `2026-11-27 01:34` — line height refinement
+- `2026-11-27 01:34` — add missing semantic token for segmented control
