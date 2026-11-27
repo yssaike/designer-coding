@@ -5550,3 +5550,4 @@
 - `2026-11-27 01:34` — line height refinement
 - `2026-11-27 01:34` — add missing semantic token for segmented control
 - `2026-11-27 01:34` — polish toast transition timing
+- `2026-11-27 01:34` — correct form field line height in high-contrast mode
