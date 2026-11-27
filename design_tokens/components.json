@@ -27,7 +27,7 @@
     "borderRadius": "24px",
     "padding": "12px",
     "shadow": "3px 4px 24px rgba(0,0,0,0.08)",
-    "maxWidth": "12px",
+    "maxWidth": "2px",
     "gap": "4px"
   },
   "tooltip": {
