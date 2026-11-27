@@ -45,7 +45,7 @@
     "fontWeight": "2px"
   },
   "avatar": {
-    "borderRadius": "12px",
+    "borderRadius": "16px",
     "borderWidth": "8px",
     "shadow": "2px 7px 22px rgba(0,0,0,0.19)",
     "size": "8px"
