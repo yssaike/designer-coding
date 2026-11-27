@@ -5547,3 +5547,4 @@
 - `2026-11-27 01:34` — correct modal background
 - `2026-11-27 01:34` — polish breadcrumb loading state in modal context
 - `2026-11-27 01:34` — patch divider component thickness
+- `2026-11-27 01:34` — line height refinement
