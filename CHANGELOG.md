@@ -5542,3 +5542,4 @@
 - `2026-11-27 01:34` — card component update
 - `2026-11-27 01:34` — tune spinner transition timing
 - `2026-11-27 01:34` — respect reduced motion in table row
+- `2026-11-27 01:34` — patch empty state gap at tablet widths
