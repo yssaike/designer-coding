@@ -5544,3 +5544,4 @@
 - `2026-11-27 01:34` — respect reduced motion in table row
 - `2026-11-27 01:34` — patch empty state gap at tablet widths
 - `2026-11-27 01:34` — resolve button border color on wide screens
+- `2026-11-27 01:34` — correct modal background

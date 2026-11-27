@@ -28,7 +28,7 @@
     "padding": "12px",
     "shadow": "3px 4px 24px rgba(0,0,0,0.08)",
     "maxWidth": "12px",
-    "gap": "24px"
+    "gap": "4px"
   },
   "tooltip": {
     "borderRadius": "6px",
