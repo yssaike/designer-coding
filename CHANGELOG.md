@@ -5556,3 +5556,4 @@
 - `2026-11-28 21:22` — correct modal line height
 - `2026-11-28 21:22` — tune card disabled state
 - `2026-11-28 21:22` — respect reduced motion in slider
+- `2026-11-28 21:22` — modal design update
