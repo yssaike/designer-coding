@@ -5553,3 +5553,4 @@
 - `2026-11-27 01:34` — correct form field line height in high-contrast mode
 - `2026-11-28 21:22` — fix toast icon size
 - `2026-11-28 21:22` — font weight adjustment
+- `2026-11-28 21:22` — correct modal line height
