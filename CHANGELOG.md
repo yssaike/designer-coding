@@ -5562,3 +5562,4 @@
 - `2026-11-28 21:22` — fix pagination alignment
 - `2026-11-28 21:22` — document dark mode token usage
 - `2026-11-28 21:22` — refine toast hover state
+- `2026-11-28 21:22` — smooth out tab transition timing

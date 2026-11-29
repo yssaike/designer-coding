@@ -62,7 +62,7 @@
     "paddingX": "24px",
     "paddingY": "24px",
     "gap": "12px",
-    "fontSize": "2px",
+    "fontSize": "16px",
     "fontWeight": "12px"
   },
   "checkbox": {
