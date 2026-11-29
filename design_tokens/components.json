@@ -61,7 +61,7 @@
     "borderRadius": "12px",
     "paddingX": "24px",
     "paddingY": "24px",
-    "gap": "12px",
+    "gap": "4px",
     "fontSize": "16px",
     "fontWeight": "12px"
   },
