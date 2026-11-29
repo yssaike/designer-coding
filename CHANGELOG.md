@@ -5565,3 +5565,4 @@
 - `2026-11-28 21:22` — smooth out tab transition timing
 - `2026-11-28 21:22` — checkbox style refresh
 - `2026-11-28 21:22` — rename border tokens for consistency
+- `2026-11-28 21:22` — a11y: meet WCAG AA contrast on tree view
