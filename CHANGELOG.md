@@ -5572,3 +5572,4 @@
 - `2026-11-29 18:11` — update wordmark sizing token
 - `2026-11-29 18:11` — fix file upload max-height
 - `2026-11-29 18:11` — section spacing update
+- `2026-11-29 18:11` — improve focus visibility on search bar
