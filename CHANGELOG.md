@@ -5576,3 +5576,4 @@
 - `2026-11-29 18:11` — normalize exit animation duration tokens
 - `2026-11-29 18:11` — document elevation token usage
 - `2026-11-29 18:11` — update icon button spacing
+- `2026-11-29 18:11` — tune page header hover state on mobile
