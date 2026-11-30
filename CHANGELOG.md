@@ -5597,3 +5597,4 @@
 - `2026-11-29 18:11` — tooltip design tweak
 - `2026-11-29 18:11` — tune radio group loading state
 - `2026-11-29 18:11` — style: update accordion divider color
+- `2026-11-29 18:11` — resolve icon button alignment
