@@ -5582,3 +5582,4 @@
 - `2026-11-29 18:11` — tune reduced-motion fallback tokens
 - `2026-11-29 18:11` — polish modal focus ring
 - `2026-11-29 18:11` — resolve banner outline
+- `2026-11-29 18:11` — style: soften radio group exit animation
