@@ -5588,3 +5588,4 @@
 - `2026-11-29 18:11` — border radius update
 - `2026-11-29 18:11` — remove unused color tokens
 - `2026-11-29 18:11` — normalize divider icon size
+- `2026-11-29 18:11` — fix menu item padding
