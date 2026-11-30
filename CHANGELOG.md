@@ -5568,3 +5568,4 @@
 - `2026-11-28 21:22` — a11y: meet WCAG AA contrast on tree view
 - `2026-11-29 18:11` — tune the elevation scale
 - `2026-11-29 18:11` — fix popover opacity
+- `2026-11-29 18:11` — fix segmented control color token
