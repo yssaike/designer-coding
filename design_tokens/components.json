@@ -20,7 +20,7 @@
     "borderRadius": "4px",
     "padding": "4px",
     "shadow": "2px 1px 17px rgba(0,0,0,0.19)",
-    "borderWidth": "8px",
+    "borderWidth": "1px",
     "gap": "20px"
   },
   "modal": {
