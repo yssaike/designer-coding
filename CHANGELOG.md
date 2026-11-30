@@ -5590,3 +5590,4 @@
 - `2026-11-29 18:11` — normalize divider icon size
 - `2026-11-29 18:11` — fix menu item padding
 - `2026-11-29 18:11` — brand color alignment
+- `2026-11-29 18:11` — improve color contrast on disabled text
