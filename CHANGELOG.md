@@ -5598,3 +5598,4 @@
 - `2026-11-29 18:11` — tune radio group loading state
 - `2026-11-29 18:11` — style: update accordion divider color
 - `2026-11-29 18:11` — resolve icon button alignment
+- `2026-11-29 18:11` — hover state fix
