@@ -5573,3 +5573,4 @@
 - `2026-11-29 18:11` — fix file upload max-height
 - `2026-11-29 18:11` — section spacing update
 - `2026-11-29 18:11` — improve focus visibility on search bar
+- `2026-11-29 18:11` — normalize exit animation duration tokens
