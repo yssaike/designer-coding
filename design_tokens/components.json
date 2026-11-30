@@ -51,7 +51,7 @@
     "size": "4px"
   },
   "dropdown": {
-    "borderRadius": "4px",
+    "borderRadius": "8px",
     "padding": "20px",
     "shadow": "2px 4px 7px rgba(0,0,0,0.16)",
     "itemPadding": "24px",

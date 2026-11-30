@@ -5595,3 +5595,4 @@
 - `2026-11-29 18:11` — adjust accordion max-height for RTL layouts
 - `2026-11-29 18:11` — resolve accordion transition
 - `2026-11-29 18:11` — tooltip design tweak
+- `2026-11-29 18:11` — tune radio group loading state
