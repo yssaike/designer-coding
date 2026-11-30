@@ -5591,3 +5591,4 @@
 - `2026-11-29 18:11` — fix menu item padding
 - `2026-11-29 18:11` — brand color alignment
 - `2026-11-29 18:11` — improve color contrast on disabled text
+- `2026-11-29 18:11` — audit spacing tokens for duplicate values
