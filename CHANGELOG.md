@@ -5578,3 +5578,4 @@
 - `2026-11-29 18:11` — update icon button spacing
 - `2026-11-29 18:11` — tune page header hover state on mobile
 - `2026-11-29 18:11` — refactor: consolidate duplicate primitive tokens
+- `2026-11-29 18:11` — dark mode color tweak
