@@ -5570,3 +5570,4 @@
 - `2026-11-29 18:11` — fix popover opacity
 - `2026-11-29 18:11` — fix segmented control color token
 - `2026-11-29 18:11` — update wordmark sizing token
+- `2026-11-29 18:11` — fix file upload max-height
