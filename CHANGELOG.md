@@ -5586,3 +5586,4 @@
 - `2026-11-29 18:11` — soften accordion exit animation
 - `2026-11-29 18:11` — consolidate duplicate primitive tokens
 - `2026-11-29 18:11` — border radius update
+- `2026-11-29 18:11` — remove unused color tokens
