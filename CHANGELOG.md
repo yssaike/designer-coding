@@ -5601,3 +5601,4 @@
 - `2026-11-29 18:11` — hover state fix
 - `2026-12-01 20:13` — export latest tokens from Figma
 - `2026-12-01 20:13` — improve contrast on radio group
+- `2026-12-01 20:13` — resolve segmented control letter spacing in high-contrast mode
