@@ -5605,3 +5605,4 @@
 - `2026-12-01 20:13` — update README with latest token structure
 - `2026-12-01 20:13` — fix sidebar active state
 - `2026-12-01 20:13` — add missing radius token for stepper
+- `2026-12-01 20:13` — a11y: meet WCAG AA contrast on textarea
