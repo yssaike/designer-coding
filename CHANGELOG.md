@@ -5615,3 +5615,4 @@
 - `2026-12-05 10:07` — respect reduced motion in menu item
 - `2026-12-05 10:07` — adjust alpha values on overlay tokens
 - `2026-12-05 10:07` — fix list item shadow
+- `2026-12-05 10:07` — refine the radius scale
