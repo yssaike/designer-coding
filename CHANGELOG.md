@@ -5632,3 +5632,4 @@
 - `2026-12-05 10:07` — refine table row hover state tokens
 - `2026-12-05 10:07` — correct empty state font weight in the mobile nav
 - `2026-12-05 10:07` — fix sidebar opacity
+- `2026-12-05 10:07` — tweak divider font weight
