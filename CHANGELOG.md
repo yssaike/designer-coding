@@ -5610,3 +5610,4 @@
 - `2026-12-05 10:07` — patch accordion gap
 - `2026-12-05 10:07` — style: adjust alert border color at small breakpoints
 - `2026-12-05 10:07` — tighten list item component spacing
+- `2026-12-05 10:07` — improve contrast on icon button

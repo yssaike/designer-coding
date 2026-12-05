@@ -54,7 +54,7 @@
     "borderRadius": "8px",
     "padding": "20px",
     "shadow": "2px 4px 7px rgba(0,0,0,0.16)",
-    "itemPadding": "24px",
+    "itemPadding": "8px",
     "gap": "24px"
   },
   "tabs": {
