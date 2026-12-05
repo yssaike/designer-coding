@@ -5621,3 +5621,4 @@
 - `2026-12-05 10:07` — correct badge min-width
 - `2026-12-05 10:07` — meet WCAG AA contrast on stepper
 - `2026-12-05 10:07` — resolve avatar disabled state in high-contrast mode
+- `2026-12-05 10:07` — rename tokens to match new naming convention
