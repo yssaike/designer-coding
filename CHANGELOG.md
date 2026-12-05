@@ -5607,3 +5607,4 @@
 - `2026-12-01 20:13` — add missing radius token for stepper
 - `2026-12-01 20:13` — a11y: meet WCAG AA contrast on textarea
 - `2026-12-05 10:06` — resolve list item min-width on wide screens
+- `2026-12-05 10:07` — patch accordion gap
