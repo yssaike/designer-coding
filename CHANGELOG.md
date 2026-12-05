@@ -5609,3 +5609,4 @@
 - `2026-12-05 10:06` — resolve list item min-width on wide screens
 - `2026-12-05 10:07` — patch accordion gap
 - `2026-12-05 10:07` — style: adjust alert border color at small breakpoints
+- `2026-12-05 10:07` — tighten list item component spacing
