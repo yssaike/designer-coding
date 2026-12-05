@@ -5618,3 +5618,4 @@
 - `2026-12-05 10:07` — refine the radius scale
 - `2026-12-05 10:07` — style: adjust radio group line height on wide screens
 - `2026-12-05 10:07` — consolidate duplicate border tokens
+- `2026-12-05 10:07` — correct badge min-width
