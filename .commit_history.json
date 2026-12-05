@@ -1,16 +1,4 @@
 {
-  "adjust list item font weight": "2026-11-10",
-  "feat: tune the z-index scale": "2026-11-10",
-  "normalize modal transition timing": "2026-11-10",
-  "add aria label to divider": "2026-11-10",
-  "update progress bar color token in nested layouts": "2026-11-10",
-  "brand spacing alignment": "2026-11-10",
-  "add token format checks to pre-commit": "2026-11-10",
-  "polish drawer loading state": "2026-11-10",
-  "respect reduced motion in skeleton": "2026-11-10",
-  "simplify the type scale": "2026-11-10",
-  "surface color update": "2026-11-10",
-  "rename spacing tokens for consistency": "2026-11-10",
   "normalize spacing scale to 8pt grid": "2026-11-11",
   "normalize token key casing": "2026-11-11",
   "refine banner border radius": "2026-11-11",
@@ -219,5 +207,12 @@
   "tune radio group loading state": "2026-11-29",
   "style: update accordion divider color": "2026-11-29",
   "resolve icon button alignment": "2026-11-29",
-  "hover state fix": "2026-11-29"
+  "hover state fix": "2026-11-29",
+  "export latest tokens from Figma": "2026-12-01",
+  "improve contrast on radio group": "2026-12-01",
+  "resolve segmented control letter spacing in high-contrast mode": "2026-12-01",
+  "update README with latest token structure": "2026-12-01",
+  "fix sidebar active state": "2026-12-01",
+  "add missing radius token for stepper": "2026-12-01",
+  "a11y: meet WCAG AA contrast on textarea": "2026-12-01"
 }
