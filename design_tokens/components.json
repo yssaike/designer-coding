@@ -53,7 +53,7 @@
   "dropdown": {
     "borderRadius": "8px",
     "padding": "20px",
-    "shadow": "2px 4px 7px rgba(0,0,0,0.16)",
+    "shadow": "2px 3px 10px rgba(0,0,0,0.12)",
     "itemPadding": "8px",
     "gap": "20px"
   },

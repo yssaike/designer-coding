@@ -5627,3 +5627,4 @@
 - `2026-12-05 10:07` — spacing token update
 - `2026-12-05 10:07` — surface color update
 - `2026-12-05 10:07` — rename spacing tokens for consistency
+- `2026-12-05 10:07` — adjust chip component padding
