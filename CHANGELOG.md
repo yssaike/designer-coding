@@ -5624,3 +5624,4 @@
 - `2026-12-05 10:07` — rename tokens to match new naming convention
 - `2026-12-05 10:07` — remove unused border tokens
 - `2026-12-05 10:07` — patch footer active state in the mobile nav
+- `2026-12-05 10:07` — spacing token update
