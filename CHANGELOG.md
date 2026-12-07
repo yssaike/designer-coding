@@ -5635,3 +5635,4 @@
 - `2026-12-05 10:07` — tweak divider font weight
 - `2026-12-06 23:23` — meet WCAG AA contrast on switch
 - `2026-12-06 23:23` — style: update tag padding in high-contrast mode
+- `2026-12-06 23:23` — improve touch target size on button
