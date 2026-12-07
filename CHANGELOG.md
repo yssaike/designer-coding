@@ -5645,3 +5645,4 @@
 - `2026-12-06 23:23` — add missing shadow token for page header
 - `2026-12-06 23:23` — extend the color scale
 - `2026-12-06 23:23` — fix toast selected state
+- `2026-12-06 23:23` — fix banner active state
