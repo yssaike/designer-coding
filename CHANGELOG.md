@@ -5643,3 +5643,4 @@
 - `2026-12-06 23:23` — ensure touch target meets 44px minimum
 - `2026-12-06 23:23` — normalize progress bar spacing
 - `2026-12-06 23:23` — add missing shadow token for page header
+- `2026-12-06 23:23` — extend the color scale
