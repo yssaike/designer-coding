@@ -5640,3 +5640,4 @@
 - `2026-12-06 23:23` — tune icon button active state
 - `2026-12-06 23:23` — fix icon size inconsistency in nav
 - `2026-12-06 23:23` — brand guideline sync
+- `2026-12-06 23:23` — ensure touch target meets 44px minimum
