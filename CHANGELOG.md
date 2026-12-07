@@ -5639,3 +5639,4 @@
 - `2026-12-06 23:23` — audit color pairs for WCAG AA compliance
 - `2026-12-06 23:23` — tune icon button active state
 - `2026-12-06 23:23` — fix icon size inconsistency in nav
+- `2026-12-06 23:23` — brand guideline sync
