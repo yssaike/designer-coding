@@ -5648,3 +5648,4 @@
 - `2026-12-06 23:23` — fix banner active state
 - `2026-12-07 17:24` — refine drawer focus ring
 - `2026-12-07 17:24` — add entrance animation for modal overlay
+- `2026-12-07 17:24` — document new color semantics
