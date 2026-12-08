@@ -5657,3 +5657,4 @@
 - `2026-12-07 17:24` — patch switch opacity
 - `2026-12-07 17:24` — refactor: rename border tokens for consistency
 - `2026-12-07 17:24` — add focus token for custom components
+- `2026-12-07 17:24` — update pagination selected state
