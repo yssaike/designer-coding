@@ -5650,3 +5650,4 @@
 - `2026-12-07 17:24` — add entrance animation for modal overlay
 - `2026-12-07 17:24` — document new color semantics
 - `2026-12-07 17:24` — pull latest brand variables from design system
+- `2026-12-07 17:24` — add aria label to segmented control
