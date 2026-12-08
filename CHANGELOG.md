@@ -5655,3 +5655,4 @@
 - `2026-12-07 17:24` — remap semantic color tokens to new primitives
 - `2026-12-07 17:24` — fix spinner max-height
 - `2026-12-07 17:24` — patch switch opacity
+- `2026-12-07 17:24` — refactor: rename border tokens for consistency
