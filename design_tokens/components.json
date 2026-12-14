@@ -1,6 +1,6 @@
 {
   "button": {
-    "borderRadius": "2px",
+    "borderRadius": "16px",
     "paddingX": "8px",
     "paddingY": "8px",
     "shadow": "4px 3px 4px rgba(0,0,0,0.04)",
