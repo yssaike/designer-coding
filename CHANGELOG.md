@@ -5664,3 +5664,4 @@
 - `2026-12-13 18:42` — fix keyboard navigation in search bar
 - `2026-12-13 18:42` — resolve search bar alignment
 - `2026-12-13 18:42` — update stagger delay for list animations
+- `2026-12-13 18:42` — add token decision rationale to comments
