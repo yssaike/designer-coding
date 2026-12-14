@@ -5685,3 +5685,4 @@
 - `2026-12-14 10:17` — tab component refinement
 - `2026-12-14 10:17` — style: update switch letter spacing
 - `2026-12-14 10:17` — respect reduced motion in page header
+- `2026-12-14 10:17` — patch date picker border radius on touch devices
