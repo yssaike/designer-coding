@@ -5687,3 +5687,4 @@
 - `2026-12-14 10:17` — respect reduced motion in page header
 - `2026-12-14 10:17` — patch date picker border radius on touch devices
 - `2026-12-14 10:17` — correct progress bar focus ring for long content
+- `2026-12-14 10:17` — refine the color scale
