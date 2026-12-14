@@ -5675,3 +5675,4 @@
 - `2026-12-13 18:42` — patch toast background
 - `2026-12-13 18:42` — badge design update
 - `2026-12-14 10:17` — add new surface token for overlay backgrounds
+- `2026-12-14 10:17` — refresh skeleton loader animation timing
