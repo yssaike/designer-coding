@@ -5668,3 +5668,4 @@
 - `2026-12-13 18:42` — normalize token key casing
 - `2026-12-13 18:42` — refine segmented control transition
 - `2026-12-13 18:42` — feat: add missing border token for breadcrumb
+- `2026-12-13 18:42` — fix clipped text in compact variant
