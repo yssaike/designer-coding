@@ -5682,3 +5682,4 @@
 - `2026-12-14 10:17` — adjust divider transition on mobile
 - `2026-12-14 10:17` — normalize divider elevation
 - `2026-12-14 10:17` — correct badge outline in modal context
+- `2026-12-14 10:17` — tab component refinement
