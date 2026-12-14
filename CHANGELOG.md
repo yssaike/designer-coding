@@ -5680,3 +5680,4 @@
 - `2026-12-14 10:17` — fix responsive type scale breakpoints
 - `2026-12-14 10:17` — resolve tooltip letter spacing
 - `2026-12-14 10:17` — adjust divider transition on mobile
+- `2026-12-14 10:17` — normalize divider elevation
