@@ -11,7 +11,7 @@
   "input": {
     "borderRadius": "6px",
     "paddingX": "20px",
-    "paddingY": "12px",
+    "paddingY": "4px",
     "borderWidth": "12px",
     "fontSize": "12px",
     "shadow": "3px 2px 8px rgba(0,0,0,0.13)"
