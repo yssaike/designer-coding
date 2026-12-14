@@ -5672,3 +5672,4 @@
 - `2026-12-13 18:42` — a11y: meet WCAG AA contrast on segmented control
 - `2026-12-13 18:42` — rebalance the color scale
 - `2026-12-13 18:42` — respect reduced motion in alert
+- `2026-12-13 18:42` — patch toast background
