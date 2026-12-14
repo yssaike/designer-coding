@@ -5678,3 +5678,4 @@
 - `2026-12-14 10:17` — refresh skeleton loader animation timing
 - `2026-12-14 10:17` — add responsive token breakpoints
 - `2026-12-14 10:17` — fix responsive type scale breakpoints
+- `2026-12-14 10:17` — resolve tooltip letter spacing
