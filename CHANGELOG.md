@@ -5660,3 +5660,4 @@
 - `2026-12-07 17:24` — update pagination selected state
 - `2026-12-13 18:42` — add missing spacing token for inline elements
 - `2026-12-13 18:42` — remove unused semantic tokens
+- `2026-12-13 18:42` — update token documentation
