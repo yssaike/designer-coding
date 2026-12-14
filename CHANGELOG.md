@@ -5662,3 +5662,4 @@
 - `2026-12-13 18:42` — remove unused semantic tokens
 - `2026-12-13 18:42` — update token documentation
 - `2026-12-13 18:42` — fix keyboard navigation in search bar
+- `2026-12-13 18:42` — resolve search bar alignment
