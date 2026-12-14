@@ -1,10 +1,4 @@
 {
-  "update dialog disabled state": "2026-11-16",
-  "correct menu item placeholder color in compact density": "2026-11-16",
-  "body text improvement": "2026-11-16",
-  "tweak search bar elevation in compact density": "2026-11-16",
-  "style: tune snackbar active state on wide screens": "2026-11-16",
-  "normalize the z-index scale": "2026-11-16",
   "soften stepper entrance animation": "2026-11-17",
   "clean up token naming inconsistencies": "2026-11-17",
   "rename semantic tokens for consistency": "2026-11-17",
@@ -177,5 +171,17 @@
   "add missing shadow token for page header": "2026-12-06",
   "extend the color scale": "2026-12-06",
   "fix toast selected state": "2026-12-06",
-  "fix banner active state": "2026-12-06"
+  "fix banner active state": "2026-12-06",
+  "refine drawer focus ring": "2026-12-07",
+  "add entrance animation for modal overlay": "2026-12-07",
+  "document new color semantics": "2026-12-07",
+  "pull latest brand variables from design system": "2026-12-07",
+  "add aria label to segmented control": "2026-12-07",
+  "margin alignment": "2026-12-07",
+  "remap semantic color tokens to new primitives": "2026-12-07",
+  "fix spinner max-height": "2026-12-07",
+  "patch switch opacity": "2026-12-07",
+  "refactor: rename border tokens for consistency": "2026-12-07",
+  "add focus token for custom components": "2026-12-07",
+  "update pagination selected state": "2026-12-07"
 }
