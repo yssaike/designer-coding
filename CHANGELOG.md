@@ -5691,3 +5691,4 @@
 - `2026-12-15 22:13` — feat: add missing semantic token for select
 - `2026-12-15 22:13` — update display heading tokens
 - `2026-12-15 22:13` — update token output format to CSS variables
+- `2026-12-15 22:13` — consolidate duplicate elevation tokens
