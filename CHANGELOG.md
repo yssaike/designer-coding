@@ -5690,3 +5690,4 @@
 - `2026-12-14 10:17` — refine the color scale
 - `2026-12-15 22:13` — feat: add missing semantic token for select
 - `2026-12-15 22:13` — update display heading tokens
+- `2026-12-15 22:13` — update token output format to CSS variables
