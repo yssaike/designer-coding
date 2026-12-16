@@ -177,5 +177,19 @@
   "rebalance the color scale": "2026-12-13",
   "respect reduced motion in alert": "2026-12-13",
   "patch toast background": "2026-12-13",
-  "badge design update": "2026-12-13"
+  "badge design update": "2026-12-13",
+  "add new surface token for overlay backgrounds": "2026-12-14",
+  "refresh skeleton loader animation timing": "2026-12-14",
+  "add responsive token breakpoints": "2026-12-14",
+  "fix responsive type scale breakpoints": "2026-12-14",
+  "resolve tooltip letter spacing": "2026-12-14",
+  "adjust divider transition on mobile": "2026-12-14",
+  "normalize divider elevation": "2026-12-14",
+  "correct badge outline in modal context": "2026-12-14",
+  "tab component refinement": "2026-12-14",
+  "style: update switch letter spacing": "2026-12-14",
+  "respect reduced motion in page header": "2026-12-14",
+  "patch date picker border radius on touch devices": "2026-12-14",
+  "correct progress bar focus ring for long content": "2026-12-14",
+  "refine the color scale": "2026-12-14"
 }

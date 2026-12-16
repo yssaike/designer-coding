@@ -5688,3 +5688,4 @@
 - `2026-12-14 10:17` — patch date picker border radius on touch devices
 - `2026-12-14 10:17` — correct progress bar focus ring for long content
 - `2026-12-14 10:17` — refine the color scale
+- `2026-12-15 22:13` — feat: add missing semantic token for select
