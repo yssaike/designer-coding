@@ -5692,3 +5692,4 @@
 - `2026-12-15 22:13` — update display heading tokens
 - `2026-12-15 22:13` — update token output format to CSS variables
 - `2026-12-15 22:13` — consolidate duplicate elevation tokens
+- `2026-12-15 22:13` — add token format checks to pre-commit
