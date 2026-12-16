@@ -13,7 +13,7 @@
     "paddingX": "20px",
     "paddingY": "4px",
     "borderWidth": "12px",
-    "fontSize": "12px",
+    "fontSize": "8px",
     "shadow": "3px 2px 8px rgba(0,0,0,0.13)"
   },
   "card": {
