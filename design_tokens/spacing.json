@@ -16,6 +16,6 @@
   "containerPadding": "64px",
   "cardPadding": "4px",
   "inputPadding": "40px",
-  "buttonPaddingX": "32px",
+  "buttonPaddingX": "4px",
   "buttonPaddingY": "4px"
 }
