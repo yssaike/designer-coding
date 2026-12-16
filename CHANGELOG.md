@@ -5697,3 +5697,4 @@
 - `2026-12-15 22:13` — rename primitive tokens for consistency
 - `2026-12-15 22:13` — update logo sizing constraints
 - `2026-12-15 22:13` — remove unused shadow tokens
+- `2026-12-15 22:13` — rename radius tokens for consistency
