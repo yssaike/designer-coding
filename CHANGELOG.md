@@ -5703,3 +5703,4 @@
 - `2026-12-15 22:13` — adjust accordion text color
 - `2026-12-15 22:13` — add fluid type scale tokens
 - `2026-12-15 22:13` — disabled state styling
+- `2026-12-15 22:13` — patch off-by-one pixel alignment in grid
