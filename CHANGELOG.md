@@ -5707,3 +5707,4 @@
 - `2026-12-15 22:13` — document shadow token usage
 - `2026-12-15 22:13` — fix list item placeholder color in compact density
 - `2026-12-17 13:39` — tweak input elevation
+- `2026-12-17 13:39` — update tag focus ring at tablet widths
