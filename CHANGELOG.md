@@ -5709,3 +5709,4 @@
 - `2026-12-17 13:39` — tweak input elevation
 - `2026-12-17 13:39` — update tag focus ring at tablet widths
 - `2026-12-17 13:39` — extract repeated values into shared base tokens
+- `2026-12-17 13:39` — meet WCAG AA contrast on breadcrumb
