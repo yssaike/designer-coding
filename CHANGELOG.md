@@ -5711,3 +5711,4 @@
 - `2026-12-17 13:39` — extract repeated values into shared base tokens
 - `2026-12-17 13:39` — meet WCAG AA contrast on breadcrumb
 - `2026-12-17 13:39` — style: tweak dropdown gap in the settings view
+- `2026-12-17 13:39` — soften table row entrance animation
