@@ -67,7 +67,7 @@
   },
   "checkbox": {
     "borderRadius": "4px",
-    "size": "2px",
+    "size": "1px",
     "borderWidth": "1px",
     "gap": "24px"
   }

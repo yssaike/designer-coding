@@ -5721,3 +5721,4 @@
 - `2026-12-19 21:33` — align brand palette with updated guidelines
 - `2026-12-19 21:33` — patch toast font weight
 - `2026-12-19 21:33` — add missing semantic token for radio group
+- `2026-12-19 21:33` — correct badge font weight in the sidebar
