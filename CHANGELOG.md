@@ -5717,3 +5717,4 @@
 - `2026-12-19 21:33` — fix avatar gap
 - `2026-12-19 21:33` — soften slider entrance animation
 - `2026-12-19 21:33` — resolve textarea font weight
+- `2026-12-19 21:33` — adjust skeleton line height
