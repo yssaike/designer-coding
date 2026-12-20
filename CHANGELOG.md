@@ -5723,3 +5723,4 @@
 - `2026-12-19 21:33` — add missing semantic token for radio group
 - `2026-12-19 21:33` — correct badge font weight in the sidebar
 - `2026-12-19 21:33` — adjust chip focus ring in dark mode
+- `2026-12-19 21:33` — resolve token alias circular references
