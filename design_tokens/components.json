@@ -3,7 +3,7 @@
     "borderRadius": "16px",
     "paddingX": "20px",
     "paddingY": "8px",
-    "shadow": "4px 3px 4px rgba(0,0,0,0.04)",
+    "shadow": "3px 8px 8px rgba(0,0,0,0.12)",
     "fontSize": "8px",
     "fontWeight": "8px",
     "gap": "12px"
