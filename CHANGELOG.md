@@ -5715,3 +5715,4 @@
 - `2026-12-19 21:33` — improve touch target size on form field
 - `2026-12-19 21:33` — font weight adjustment
 - `2026-12-19 21:33` — fix avatar gap
+- `2026-12-19 21:33` — soften slider entrance animation
