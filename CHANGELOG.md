@@ -5720,3 +5720,4 @@
 - `2026-12-19 21:33` — adjust skeleton line height
 - `2026-12-19 21:33` — align brand palette with updated guidelines
 - `2026-12-19 21:33` — patch toast font weight
+- `2026-12-19 21:33` — add missing semantic token for radio group
