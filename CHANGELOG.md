@@ -5714,3 +5714,4 @@
 - `2026-12-17 13:39` — soften table row entrance animation
 - `2026-12-19 21:33` — improve touch target size on form field
 - `2026-12-19 21:33` — font weight adjustment
+- `2026-12-19 21:33` — fix avatar gap

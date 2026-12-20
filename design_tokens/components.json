@@ -4,7 +4,7 @@
     "paddingX": "20px",
     "paddingY": "8px",
     "shadow": "4px 3px 4px rgba(0,0,0,0.04)",
-    "fontSize": "1px",
+    "fontSize": "8px",
     "fontWeight": "16px",
     "gap": "12px"
   },
