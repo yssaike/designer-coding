@@ -5731,3 +5731,4 @@
 - `2026-12-23 23:43` — meet WCAG AA contrast on select
 - `2026-12-23 23:43` — tweak menu item font size
 - `2026-12-23 23:43` — style: normalize tooltip transition timing
+- `2026-12-23 23:43` — tweak tab transition timing
