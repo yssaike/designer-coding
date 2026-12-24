@@ -145,5 +145,17 @@
   "meet WCAG AA contrast on breadcrumb": "2026-12-17",
   "style: tweak dropdown gap in the settings view": "2026-12-17",
   "soften table row entrance animation": "2026-12-17",
-  "improve touch target size on form field": "2026-12-19"
+  "improve touch target size on form field": "2026-12-19",
+  "font weight adjustment": "2026-12-19",
+  "fix avatar gap": "2026-12-19",
+  "soften slider entrance animation": "2026-12-19",
+  "resolve textarea font weight": "2026-12-19",
+  "adjust skeleton line height": "2026-12-19",
+  "align brand palette with updated guidelines": "2026-12-19",
+  "patch toast font weight": "2026-12-19",
+  "add missing semantic token for radio group": "2026-12-19",
+  "correct badge font weight in the sidebar": "2026-12-19",
+  "adjust chip focus ring in dark mode": "2026-12-19",
+  "resolve token alias circular references": "2026-12-19",
+  "adjust select placeholder color in the settings view": "2026-12-19"
 }

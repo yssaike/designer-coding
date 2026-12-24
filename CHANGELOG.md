@@ -5725,3 +5725,4 @@
 - `2026-12-19 21:33` — adjust chip focus ring in dark mode
 - `2026-12-19 21:33` — resolve token alias circular references
 - `2026-12-19 21:33` — adjust select placeholder color in the settings view
+- `2026-12-23 23:43` — fix missing italic weight token
