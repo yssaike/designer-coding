@@ -46,7 +46,7 @@
   },
   "avatar": {
     "borderRadius": "4px",
-    "borderWidth": "12px",
+    "borderWidth": "8px",
     "shadow": "1px 5px 11px rgba(0,0,0,0.16)",
     "size": "2px"
   },
