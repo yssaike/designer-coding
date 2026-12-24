@@ -5736,3 +5736,4 @@
 - `2026-12-23 23:43` — tweak page header border radius
 - `2026-12-23 23:43` — normalize snackbar transition timing
 - `2026-12-23 23:43` — tweak toast placeholder color
+- `2026-12-23 23:43` — tidy up token category groupings
