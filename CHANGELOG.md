@@ -5741,3 +5741,4 @@
 - `2026-12-23 23:43` — a11y: add aria label to spinner
 - `2026-12-23 23:43` — font family swap
 - `2026-12-23 23:43` — patch divider component thickness
+- `2026-12-23 23:43` — scroll animation fix
