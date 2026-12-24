@@ -5743,3 +5743,4 @@
 - `2026-12-23 23:43` — patch divider component thickness
 - `2026-12-23 23:43` — scroll animation fix
 - `2026-12-23 23:43` — accent color adjustment
+- `2026-12-23 23:43` — clean up token naming inconsistencies
