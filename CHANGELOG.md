@@ -5728,3 +5728,4 @@
 - `2026-12-23 23:43` — fix missing italic weight token
 - `2026-12-23 23:43` — checkbox style refresh
 - `2026-12-23 23:43` — correct date picker shadow in dark mode
+- `2026-12-23 23:43` — meet WCAG AA contrast on select
