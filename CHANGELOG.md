@@ -5737,3 +5737,4 @@
 - `2026-12-23 23:43` — normalize snackbar transition timing
 - `2026-12-23 23:43` — tweak toast placeholder color
 - `2026-12-23 23:43` — tidy up token category groupings
+- `2026-12-23 23:43` — fix keyboard navigation in chip
